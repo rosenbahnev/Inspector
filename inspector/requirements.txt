@@ -1,0 +1,4 @@
+# Pin to exact version. The Node Playwright server in ../server must use the
+# same version — the WebSocket protocol changes between minor releases.
+playwright==1.55.0
+

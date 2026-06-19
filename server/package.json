@@ -1,0 +1,13 @@
+{
+  "name": "inspector-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Playwright browser server. Python clients connect via WebSocket.",
+  "scripts": {
+    "start": "playwright run-server --port 4242 --path /",
+    "install-browser": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "1.55.0"
+  }
+}
