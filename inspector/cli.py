@@ -84,14 +84,14 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument(
         "--timeout",
         type=float,
-        default=30.0,
-        help="Seconds to wait for the watched request after reload (default: 30)",
+        default=25.0,
+        help="Seconds to wait for the watched request after reload (default: 25)",
     )
     p.add_argument(
         "--nav-timeout",
         type=float,
-        default=30.0,
-        help="Seconds for page navigation timeout (default: 30)",
+        default=25.0,
+        help="Seconds for page navigation timeout (default: 25)",
     )
     p.add_argument(
         "--report",

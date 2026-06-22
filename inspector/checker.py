@@ -81,8 +81,8 @@ async def run_check(
     snippet_source: str,
     wait_for: str = DEFAULT_WAIT_FOR,
     server: str = "ws://localhost:4242/",
-    timeout: float = 30.0,
-    nav_timeout: float = 30.0,
+    timeout: float = 25.0,
+    nav_timeout: float = 25.0,
 ) -> Report:
     """Run the four-step check and return a Report.
 
